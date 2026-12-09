@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PrepConnect
 
 PrepConnect is a role-aware alumni–student career community. Students ask questions, explore alumni and interview experiences, and request mentorship. Alumni share placement experiences and answer questions. Administrators manage companies, users, and content.
@@ -24,7 +25,7 @@ The client uses `Authorization: Bearer <JWT>` for API requests. The server check
 ## Run locally
 
 1. Create a PostgreSQL database named `prepconnect`.
-2. Copy `.env.example` to `.env` and `backend/.env.example` to `backend/.env`; set `DATABASE_URL` and a strong `JWT_SECRET`.
+2. Copy `backend/.env.example` to `backend/.env`; set `DATABASE_URL` and a strong `JWT_SECRET`. The frontend API URL is configured in `frontend/.env` as `VITE_API_URL` (default: `http://localhost:5000/api`).
 3. Run the database scripts:
 
 ```bash
@@ -39,7 +40,7 @@ npm run install:all
 npm run dev
 ```
 
-Open `http://localhost:5173`. API health is at `http://localhost:5000/health`.
+Open `http://localhost:5174`. API health is at `http://localhost:5000/health`.
 
 ## Demo accounts
 
@@ -61,3 +62,4 @@ The seed file defines `maya@student.demo` (student), `arjun@alumni.demo` (alumni
 
 See [API_DOCUMENTATION.md](API_DOCUMENTATION.md) for a route and permission reference.
 # prep-connect
+=======

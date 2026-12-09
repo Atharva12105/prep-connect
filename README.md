@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PrepConnect
 
 PrepConnect is a role-aware alumni–student career community. Students ask questions, explore alumni and interview experiences, and request mentorship. Alumni share placement experiences and answer questions. Administrators manage companies, users, and content.
@@ -61,3 +62,4 @@ The seed file defines `maya@student.demo` (student), `arjun@alumni.demo` (alumni
 
 See [API_DOCUMENTATION.md](API_DOCUMENTATION.md) for a route and permission reference.
 # prep-connect
+=======
